@@ -1,0 +1,19 @@
+# 构建产物
+/target/
+/dist/
+
+# 本地资料：研究脚本、交接文档、旧版源码，仅保留在本机
+/_local/
+
+# 工作区内部数据
+/.workbuddy/
+
+# 编辑器与系统文件
+.vscode/
+.idea/
+__pycache__/
+*.pyc
+Thumbs.db
+Desktop.ini
+.DS_Store
+*.miora
